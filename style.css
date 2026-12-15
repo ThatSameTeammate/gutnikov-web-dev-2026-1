@@ -1,0 +1,90 @@
+
+
+
+html {
+    font-family: "JetBrains Mono";
+    font-size: 18px;
+    font-weight: normal;
+    color: black;
+}
+
+img {
+    width: 750px;
+    height: 500px;
+    margin-top: 2rem;
+}
+
+table {
+
+    border: 2px solid black;
+    border-collapse: collapse;
+    text-align: center;
+    margin-bottom: 2rem;
+    margin-top: 2rem;
+}
+
+td,
+th {
+    border: 2px solid black;
+    padding: 0.5rem;
+}
+
+a {
+    text-decoration: none;
+    font-family: "JetBrains Mono";
+    font-size: 18px;
+    color: black;
+}
+
+a:hover {
+    color: orange;
+    cursor: pointer;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    padding-top: 0.4rem;
+    padding-bottom: 0.4rem;
+    padding-left: 2rem;
+}
+
+.ft-a {
+    color: white;
+}
+
+h1 {
+    margin-left: 3rem;
+    margin-bottom: 2rem;
+}
+
+.menu {
+    margin-left: 2.5rem;
+}
+
+.menu>a {
+    margin: 0.5rem;
+}
+
+main {
+    margin-left: 3rem;
+}
+
+.about-us>p {
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.u-fc>ul {
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+    margin-left: -2rem;
+}
+
+td:last-child::after {
+    content: "\20BD";
+}
