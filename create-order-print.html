@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Собрать заказ (Версия для печати) - Food Construct</title>
+    <link rel="stylesheet" href="styles/create-order-print.css">
+</head>
+
+<body>
+    <main>
+        <div class="print-header">
+            <h1>Food Construct</h1>
+            <p>Бланк для оформления заказа</p>
+        </div>
+
+        <section class="soups">
+            <h2>Супы</h2>
+            <div class="soup-list menu-grid"></div>
+        </section>
+
+        <section class="meals">
+            <h2>Основные блюда</h2>
+            <div class="meal-list menu-grid"></div>
+        </section>
+
+        <section class="drinks">
+            <h2>Напитки</h2>
+            <div class="drink-list menu-grid"></div>
+        </section>
+
+        <div class="order-form">
+            <h2>Бланк заказа</h2>
+            <form autocomplete="off" action="#">
+                <div class="form-columns">
+                    <div class="form-col">
+                        <h3>Ваш заказ</h3>
+                        <p><label for="soup-select">Суп</label></p>
+                        <p><select name="soup" id="soup-select">
+                                <option value="blank">Не выбрано</option>
+                            </select></p>
+
+                        <p><label for="meal-select">Главное блюдо</label></p>
+                        <p><select name="meal" id="meal-select">
+                                <option value="blank">Не выбрано</option>
+                            </select></p>
+
+                        <p><label for="drink-select">Напиток</label></p>
+                        <p><select name="drink" id="drink-select">
+                                <option value="blank">Не выбрано</option>
+                            </select></p>
+
+                        <p><label for="order-comment">Комментарии к заказу</label></p>
+                        <p><textarea name="order-comment" id="order-comment" rows="3"></textarea></p>
+                    </div>
+
+                    <div class="form-col">
+                        <h3>Ваши данные</h3>
+                        <p><label for="full-name">Имя</label></p>
+                        <p><input type="text" name="full-name" id="full-name"></p>
+
+                        <p><label for="email">Email</label></p>
+                        <p><input type="email" id="email" name="email"></p>
+
+                        <p><label for="phone">Номер телефона</label></p>
+                        <p><input type="tel" id="phone" name="phone"></p>
+
+                        <p><label for="address">Адрес доставки</label></p>
+                        <p><input type="text" name="address" id="address"></p>
+
+                        <p>Время доставки:</p>
+                        <p><input type="radio" name="order-time" value="faster" id="faster"><label for="faster">Как
+                                можно быстрее</label></p>
+                        <p><input type="radio" name="order-time" value="specified" id="specified"><label
+                                for="specified">К назначенному времени</label></p>
+                        <p><label for="time">Укажите время доставки</label></p>
+                        <p><input type="time" name="time" id="time"></p>
+                    </div>
+                </div>
+
+                <div class="print-notice">
+                    <p><b>Примечание:</b> Заполните этот бланк от руки, либо продиктуйте заказ по телефону.</p>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <script src="scripts/megamassive.js"></script>
+    <script src="scripts/create-order-print.js"></script>
+</body>
+
+</html>

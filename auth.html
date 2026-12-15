@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Войти - Food Construct</title>
+    <link rel="stylesheet" href="styles/auth.css">
+</head>
+
+<body>
+    <main>
+        <form action="https://httpbin.org/post" method="post" class="auth" enctype="text/plain" autocomplete="off">
+            <p class="auth-login">Логин: <input type="text" name="login" required></p>
+            <p class="auth-password">Пароль: <input type="password" name="password" required></p>
+
+            <p class="auth-remember-me"><input type="checkbox" name="remember-me">Запомнить меня</p>
+
+            <button class="submit" type="submit">Войти</button>
+            <button class="reset" type="reset">Сброс</button>
+        </form>
+    </main>
+</body>
+
+</html>

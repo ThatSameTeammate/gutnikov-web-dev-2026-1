@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <link rel="stylesheet" href="styles/feedback.css">
+    <title>Обратная связь - Food Construct</title>
+</head>
+
+<body>
+    <main>
+        <form class="feedback" autocomplete="off" enctype="multipart/form-data" action="https://httpbin.org/post"
+            method="post">
+            <p class="full-name">Ваше ФИО: <input name="full-name" type="text"></p>
+
+            <p class="email">Ваш email: <input name="email" type="email"></p>
+
+            <p class="hdyhas">Откуда Вы узнали о нас?:
+            <p><input type="radio" group="hdyhas" name="hdyhas" value="friends">От знакомых</p>
+            <p><input type="radio" group="hdyhas" name="hdyhas" value="ad">Из рекламы</p>
+            <p><input type="radio" group="hdyhas" name="hdyhas" value="sm">Из соц-сетей</p>
+            <p><input type="radio" group="hdyhas" name="hdyhas" value="search">Из поиска</p>
+            <p><input type="radio" group="hdyhas" name="hdyhas" value="myself">Нашел сам</p>
+            <p><input type="radio" group="hdyhas" name="hdyhas" value="other">Другое</p>
+            </p>
+
+            <p class="tor">Укажите тип обращения:
+                <select name="tor">
+                    <option value="blank">Выберите</option>
+                    <option value="suggestion">Предолжение</option>
+                    <option value="complaint">Жалоба</option>
+                </select>
+            </p>
+
+            <p class="comment">Ваш комментарий:<br><textarea name="comment"></textarea></p>
+
+            <p class="file">Ваши файлы: <input type="file" name="file" multiple></p>
+
+            <p class="agree"><input type="checkbox" name="agree" required>Даю согласие на обработку персональных
+                данных
+            </p>
+
+            <button class="submit" type="submit">Отправить</button>
+            <button class="reset" type="reset">Сбросить</button>
+        </form>
+    </main>
+</body>
+
+</html>

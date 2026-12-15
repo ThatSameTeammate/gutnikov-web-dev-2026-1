@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Construct - Здоровые ланчи с доставкой</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles/landing.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Food Construct</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">О нас</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="landing.html">Акции</a></li>
+                    <li class="nav-item"><a class="nav-link" href="create-order.html">Собрать ланч</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#feedback">Контакты</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-custom px-3" href="create-order.html">Заказать</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-center">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h1 class="display-4 fw-bold mb-4">Идеальный обед для занятых людей</h1>
+                    <p class="lead mb-5 fs-5">Свежие продукты, быстрая доставка и продуманное меню. Соберите свой
+                        идеальный ланч прямо сейчас!</p>
+                    <a href="create-order.html" class="btn btn-custom btn-lg px-5 py-3">Собрать ланч</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Почему выбирают нас?</h2>
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <div class="p-4 feature-box h-100 rounded-3">
+                        <i class="bi bi-truck icon-large mb-3 d-block"></i>
+                        <h4 class="fw-bold">Бесплатная доставка</h4>
+                        <p class="text-muted mb-0">Доставляем обеды по всей Москве совершенно бесплатно в удобное для
+                            вас время.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="p-4 feature-box h-100 rounded-3">
+                        <i class="bi bi-box-seam icon-large mb-3 d-block"></i>
+                        <h4 class="fw-bold">Надёжная упаковка</h4>
+                        <p class="text-muted mb-0">Наши контейнеры сохраняют температуру и не дают блюдам перемешаться в
+                            пути.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="p-4 feature-box h-100 rounded-3">
+                        <i class="bi bi-clock-history icon-large mb-3 d-block"></i>
+                        <h4 class="fw-bold">Работаем весь день</h4>
+                        <p class="text-muted mb-0">Привезём горячую еду с 7:00 до 23:00 без перерывов на обед.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-orange py-5 text-center text-dark">
+        <div class="container py-4">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="fw-bold mb-3">Голодны? Мы уже готовим!</h2>
+                    <p class="lead mb-4">Выберите любимые блюда из нашего меню и получите скидку на первый заказ.</p>
+                    <a href="create-order.html" class="btn btn-dark btn-lg px-5 py-3 fw-bold">Перейти к меню</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="feedback" class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-8 col-lg-6">
+                    <h2 class="text-center mb-4 fw-bold">Есть вопросы?</h2>
+                    <form action="https://httpbin.org/post" method="POST" class="p-4 bg-white rounded shadow-sm border">
+                        <div class="mb-3">
+                            <label for="name" class="form-label fw-bold">Ваше имя</label>
+                            <input type="text" class="form-control" id="name" name="name" required
+                                placeholder="Иван Иванов">
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label fw-bold">Email</label>
+                            <input type="email" class="form-control" id="email" name="email" required
+                                placeholder="example@mail.ru">
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label fw-bold">Сообщение</label>
+                            <textarea class="form-control" id="message" name="message" rows="4" required
+                                placeholder="Напишите нам..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-custom w-100 py-2">Отправить сообщение</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-bg">
+        <div class="container">
+            <div class="row g-4 text-center text-md-start">
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">Food Construct</h5>
+                    <p class="text-secondary small">Доставка бизнес-ланчей в Москве. Вкусно, быстро, надёжно.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">Контакты</h5>
+                    <ul class="list-unstyled text-secondary small">
+                        <li class="mb-2"><i class="bi bi-telephone me-2"></i> <a href="tel:+70000000000"
+                                class="text-secondary text-decoration-none">+7-000-000-00-00</a></li>
+                        <li class="mb-2"><i class="bi bi-envelope me-2"></i> <a href="mailto:info@fc.ru"
+                                class="text-secondary text-decoration-none">info@fc.ru</a></li>
+                        <li class="mb-2"><i class="bi bi-geo-alt me-2"></i> Москва, ул. Пушкина, 10</li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">Ссылки</h5>
+                    <ul class="list-unstyled text-secondary small">
+                        <li class="mb-2"><a href="index.html" class="text-secondary text-decoration-none">О нас</a></li>
+                        <li class="mb-2"><a href="create-order.html" class="text-secondary text-decoration-none">Собрать
+                                заказ</a></li>
+                        <li class="mb-2"><a href="order-history.html"
+                                class="text-secondary text-decoration-none">История заказов</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="mt-4 border-secondary">
+            <div class="text-center text-secondary small">
+                &copy; 2026 Food Construct. Все права защищены.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
