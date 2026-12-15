@@ -1,0 +1,174 @@
+@font-face {
+    font-family: 'JetBrains Mono';
+    src: url('../font/static/JetBrainsMono-Regular.ttf');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "JetBrains Mono";
+    src: url('../font/static/JetBrainsMono-Bold.ttf');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'JetBrains Mono';
+    src: url('../font/static/JetBrainsMono-BoldItalic.ttf');
+    font-weight: bold;
+    font-style: italic;
+}
+
+
+
+* {
+    font-family: "JetBrains Mono", Arial, sans-serif;
+    font-size: 14px;
+    color: #000;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #fff;
+}
+
+.print-header {
+    text-align: center;
+    border-bottom: 2px solid #000;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+}
+
+h1 {
+    font-size: 24px;
+    margin: 0 0 10px 0;
+}
+
+h2 {
+    font-size: 18px;
+    border-bottom: 1px solid #000;
+    padding-bottom: 5px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.menu-grid>div {
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 0;
+    page-break-inside: avoid;
+}
+
+.menu-grid p {
+    margin: 0 0 5px 0;
+}
+
+.menu-grid .soup-count,
+.menu-grid .meal-count,
+.menu-grid .drink-count {
+    font-size: 12px;
+    color: #555;
+}
+
+.menu-grid .soup-price,
+.menu-grid .meal-price,
+.menu-grid .drink-price {
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+
+.order-form {
+    margin-top: 30px;
+    border-top: 2px solid #000;
+    padding-top: 20px;
+}
+
+.form-columns {
+    display: flex;
+    gap: 20px;
+}
+
+.form-col {
+    flex: 1;
+}
+
+.form-col p {
+    margin: 5px 0;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 2px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="time"],
+select,
+textarea {
+    width: 100%;
+    max-width: 300px;
+    padding: 4px;
+    border: 1px solid #000;
+    background: transparent;
+    border-radius: 0;
+}
+
+textarea {
+    height: 60px;
+    resize: none;
+}
+
+
+.print-notice {
+    margin-top: 20px;
+    padding: 10px;
+    border: 1px dashed #000;
+    font-size: 14px;
+    text-align: center;
+}
+
+
+@media print {
+    body {
+        padding: 0;
+    }
+
+    .form-col input,
+    .form-col select,
+    .form-col textarea {
+        border-bottom: 1px solid #000;
+        border-top: none;
+        border-left: none;
+        border-right: none;
+        background: transparent;
+        outline: none;
+    }
+
+    .print-notice {
+        display: none;
+        /* Скрываем подсказку на бумаге */
+    }
+
+    @page {
+        size: A4;
+        margin: 1.5cm;
+    }
+}

@@ -1,0 +1,62 @@
+@font-face {
+    font-family: 'JetBrains Mono';
+    src: url('font/static/JetBrainsMono-Regular.ttf');
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "JetBrains Mono";
+    src: url('font/static/JetBrainsMono-Bold.ttf');
+    font-weight: bold;
+}
+
+body {
+    font-family: "JetBrains Mono", monospace;
+    color: #000;
+}
+
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('images/index.png') center/cover;
+    color: white;
+    padding: 120px 0;
+    border-bottom: 4px solid tomato;
+}
+
+.text-tomato {
+    color: tomato !important;
+}
+
+.bg-tomato {
+    background-color: tomato !important;
+}
+
+.btn-custom {
+    background-color: tomato;
+    color: white;
+    border: 2px solid tomato;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-custom:hover {
+    background-color: white;
+    color: tomato;
+    border: 2px solid tomato;
+}
+
+.feature-box {
+    border-left: 4px solid tomato;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.icon-large {
+    font-size: 2.5rem;
+    color: tomato;
+}
+
+.footer-bg {
+    background-color: black;
+    color: white;
+    padding: 40px 0;
+}

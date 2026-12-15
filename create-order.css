@@ -1,0 +1,474 @@
+@font-face {
+    font-family: 'JetBrains Mono';
+    src: url('../font/static/JetBrainsMono-Regular.ttf');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "JetBrains Mono";
+    src: url('../font/static/JetBrainsMono-Bold.ttf');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'JetBrains Mono';
+    src: url('../font/static/JetBrainsMono-BoldItalic.ttf');
+    font-weight: bold;
+    font-style: italic;
+}
+
+
+* {
+    font-family: "JetBrains Mono";
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+section>div {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-column-gap: 10px;
+    grid-row-gap: 10px;
+}
+
+header {
+    display: flex;
+    flex-flow: column wrap;
+    position: sticky;
+    border-bottom: 2px solid black;
+    z-index: 10;
+    top: 0;
+    border-bottom: 2px solid black;
+    background-color: white;
+}
+
+section>div>div {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    border-radius: 35px;
+    cursor: pointer;
+    filter: drop-shadow(17px 19px 24px rgba(0, 0, 0, 0.13));
+    background-color: white;
+}
+
+h1 {
+    text-align: center;
+    font-size: 32px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+section {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+section>div>div:hover {
+    border: 2px solid tomato;
+}
+
+section>div>div button:hover {
+    background-color: tomato;
+    color: white;
+    filter: none;
+}
+
+section>div>div>img {
+    justify-content: center;
+    align-items: center;
+    border-radius: 35px;
+    max-width: 320px;
+}
+
+section>div>div>.price {
+    font-size: 18px;
+}
+
+section>div>div>.name {
+    font-size: 18px;
+}
+
+section>div>div>button {
+    background-color: #f1eee9;
+    margin: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 30px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.menu {
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.menu>a {
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    margin-bottom: 3px;
+}
+
+.menu>a:hover {
+    cursor: pointer;
+    color: tomato;
+}
+
+.menu>.active-a {
+    background-color: tomato;
+    color: white;
+}
+
+.menu>.active-a:hover {
+    color: white;
+}
+
+footer {
+    z-index: 10;
+    position: sticky;
+    bottom: 0;
+}
+
+.footer-inner {
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+footer>div>p>a {
+    text-decoration: none;
+    color: white;
+}
+
+footer>div>p>a:hover {
+    cursor: pointer;
+    color: tomato;
+}
+
+footer>div>p {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin: 10px;
+}
+
+.order-form>h2 {
+    text-align: center;
+}
+
+textarea {
+    width: 375px;
+    height: 125px;
+    resize: none;
+}
+
+label:hover {
+    cursor: pointer;
+}
+
+#submit-button {
+    color: white;
+    background-color: green;
+    border: 1px solid white;
+}
+
+#submit-button:hover {
+    color: green;
+    background-color: white;
+    border: 2px solid green;
+}
+
+#reset-button {
+    color: white;
+    background-color: red;
+    border: 1px solid white;
+}
+
+#reset-button:hover {
+    color: red;
+    background-color: white;
+    border: 2px solid red;
+}
+
+button {
+    padding: 6px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    background-color: lightgray;
+    border: 2px solid black;
+}
+
+h2 {
+    margin-top: 75px;
+}
+
+
+
+.menu-grid>div.selected,
+section>div>div.selected {
+    border: 2px solid tomato;
+}
+
+.empty-order-message {
+    display: none;
+    font-style: italic;
+    color: gray;
+    margin-bottom: 15px;
+}
+
+.order-summary.is-empty .empty-order-message {
+    display: block;
+}
+
+.order-summary.is-empty .selected-items-wrapper {
+    display: none;
+}
+
+.selected-dish {
+    padding: 10px;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+    background-color: white;
+    margin-bottom: 15px;
+    min-height: 38px;
+    font-size: 15px;
+}
+
+.selected-dish.active {
+    border-color: tomato;
+    background-color: whitesmoke;
+    font-weight: bold;
+}
+
+.order-total {
+    display: none;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.order-summary:not(.is-empty) .order-total {
+    display: block;
+}
+
+.total-price {
+    margin-top: 5px;
+    font-size: 18px;
+    color: tomato;
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    background-color: transparent;
+    color: green;
+    border: 1px solid green;
+    padding: 6px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filter-btn:hover {
+    background-color: #e0f2e0;
+}
+
+.filter-btn.active {
+    background-color: green;
+    color: white;
+}
+
+.variants {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.variant-each {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    background-color: white;
+}
+
+.variant-each figure.meal-each {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: 0 0 10px 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    background: none;
+}
+
+.variant-each figure.meal-each img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-right: 15px;
+    transition: transform 0.3s ease;
+}
+
+.variant-each figure.meal-each figcaption {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.variant-each figure.meal-each:hover img {
+    transform: translateY(-5px) scale(1.1);
+}
+
+.dessert-info {
+    margin-top: 20px;
+    font-size: 14px;
+    color: gray;
+    font-style: italic;
+}
+
+#custom-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    max-width: 400px;
+    width: 90%;
+}
+
+.modal-content p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+#modal-ok-btn {
+    background-color: black;
+    color: white;
+    border: 2px solid black;
+    padding: 10px 30px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#modal-ok-btn:hover {
+    background-color: white;
+    color: black;
+}
+
+@media (device-width<=800px) {
+    .variants {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    section>div {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .menu {
+        justify-content: space-between;
+    }
+}
+
+@media (device-width<=600px) {
+    .variants {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        text-align: center;
+    }
+
+    .menu {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu a {
+        font-size: 20px;
+    }
+
+    section>h2 {
+        text-align: center;
+    }
+
+    section>div {
+        grid-template-columns: 1fr;
+    }
+}
+
+#go-to-buy-btn {
+    display: none;
+
+    position: fixed;
+    bottom: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+
+    background-color: green;
+    color: white;
+    border: 2px solid green;
+    padding: 12px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    transition: 0.3s;
+}
+
+#go-to-buy-btn.visible {
+    display: block !important;
+}
+
+#go-to-buy-btn:hover {
+    background-color: white;
+    color: green;
+    border: 2px solid green;
+}

@@ -1,0 +1,80 @@
+@font-face {
+    font-family: 'JetBrains Mono';
+    src: url('../font/static/JetBrainsMono-Regular.ttf');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "JetBrains Mono";
+    src: url('../font/static/JetBrainsMono-Bold.ttf');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "JetBrains Mono";
+    src: url('../font/static/JetBrainsMono-Bold.ttf');
+    font-weight: normal;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'JetBrains Mono';
+    src: url('../font/static/JetBrainsMono-BoldItalic.ttf');
+    font-weight: bold;
+    font-style: italic;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: "JetBrains Mono";
+}
+
+body {
+    background-image: url("../images/index.png");
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+form {
+    border: 2px solid black;
+    text-align: left;
+    padding-left: 10px;
+    background-color: white;
+    width: 300px;
+    position: fixed;
+    border-radius: 20px;
+    margin-left: 38rem;
+    margin-top: 17rem;
+}
+
+button {
+    margin-bottom: 5px;
+    margin-left: 4em;
+    border: 2px solid white;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+.submit {
+    color: white;
+    background-color: green;
+}
+
+.submit:hover {
+    color: green;
+    background-color: white;
+}
+
+.reset {
+    color: white;
+    background-color: red;
+}
+
+.reset:hover {
+    color: red;
+    background-color: white;
+}
